@@ -46,8 +46,8 @@
 <!-- 활동 파동 그래프 (다크/라이트 자동 전환) -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=gyungmini306-blip&bg_color=0d1117&color=8fa2f8&line=5c6bc0&point=e6edf3&area=true&hide_border=true" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=gyungmini306-blip&bg_color=ffffff&color=3b4998&line=5c6bc0&point=24292f&area=true&hide_border=true" width="100%" alt="Activity Graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=gyungmini306-blip&bg_color=0d1117&color=8fa2f8&line=5c6bc0&point=e6edf3&area=true&hide_border=true" />
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=gyungmini306-blip&bg_color=ffffff&color=3b4998&line=5c6bc0&point=24292f&area=true&hide_border=true" width="100%" alt="Activity Graph" />
   </picture>
 </p>
 
