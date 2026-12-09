@@ -51,11 +51,12 @@
   </picture>
 </p>
 
-<!-- GitAnimals -->
+<!-- 팩맨 잔디 애니메이션 (다크/라이트 자동 전환) -->
 <p align="center">
-  <a href="https://github.com/devxb/gitanimals">
-    <img src="https://render.gitanimals.org/farms/gyungmini306-blip" width="600" height="300" alt="GitAnimals" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gyungmini306-blip/gyungmini306-blip/output/pacman-contribution-graph-dark.svg" />
+    <img src="https://raw.githubusercontent.com/gyungmini306-blip/gyungmini306-blip/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution graph" />
+  </picture>
 </p>
 
 <!-- 하단 물결 (다크/라이트 자동 전환) -->
