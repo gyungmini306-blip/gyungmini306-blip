@@ -24,8 +24,8 @@
 <h3 align="center">🌙 Tech Stack</h3>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cjs%2Chtml%2Ccss%2Carduino%2Cgit&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=py,js,html,css,arduino,git&theme=light" alt="Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Ccpp%2Cjs%2Chtml%2Ccss%2Carduino%2Cgit%2Cvscode&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=py,cpp,js,html,css,arduino,git,vscode&theme=light" alt="Tech Stack" />
   </picture>
 </p>
 
@@ -40,6 +40,14 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=gyungmini306-blip&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=c9d1d9" />
     <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=gyungmini306-blip&layout=compact&hide_border=true&bg_color=ffffff&title_color=24292f&text_color=57606a" alt="Top Languages" />
+  </picture>
+</p>
+
+<!-- 연속 커밋 Streak 카드 (다크/라이트 자동 전환) -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=gyungmini306-blip&hide_border=true&background=0d1117&ring=8fa2f8&fire=8fa2f8&currStreakLabel=8fa2f8&sideLabels=c9d1d9&currStreakNum=e6edf3&sideNums=e6edf3&dates=8b949e&stroke=272d5e" />
+    <img src="https://streak-stats.demolab.com?user=gyungmini306-blip&hide_border=true&background=ffffff&ring=3b4998&fire=3b4998&currStreakLabel=3b4998&sideLabels=57606a&currStreakNum=24292f&sideNums=24292f&dates=6e7781&stroke=dfe4f4" alt="GitHub Streak" />
   </picture>
 </p>
 
