@@ -51,9 +51,11 @@
   </picture>
 </p>
 
-<!-- 스페이스 슈터 잔디 애니메이션 -->
+<!-- GitAnimals -->
 <p align="center">
-  <img src="game.gif" width="100%" alt="Space Shooter" />
+  <a href="https://github.com/devxb/gitanimals">
+    <img src="https://render.gitanimals.org/farms/gyungmini306-blip" width="600" height="300" alt="GitAnimals" />
+  </a>
 </p>
 
 <!-- 하단 물결 (다크/라이트 자동 전환) -->
