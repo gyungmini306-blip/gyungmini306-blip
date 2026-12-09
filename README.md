@@ -24,7 +24,7 @@
 <h3 align="center">🌙 Tech Stack</h3>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,js,html,css,arduino,git&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cjs%2Chtml%2Ccss%2Carduino%2Cgit&theme=dark" />
     <img src="https://skillicons.dev/icons?i=py,js,html,css,arduino,git&theme=light" alt="Tech Stack" />
   </picture>
 </p>
@@ -34,12 +34,12 @@
 <!-- 통계 카드 + 많이 쓴 언어 (다크/라이트 자동 전환, 높이 통일) -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=gyungmini306-blip&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=c9d1d9&icon_color=8fa2f8&ring_color=8fa2f8" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=gyungmini306-blip&show_icons=true&include_all_commits=true&hide_border=true&bg_color=ffffff&title_color=24292f&text_color=57606a&icon_color=3b4998&ring_color=3b4998" alt="GitHub Stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=gyungmini306-blip&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=c9d1d9&icon_color=8fa2f8&ring_color=8fa2f8" />
+    <img height="165" src="https://github-readme-stats.shion.dev/api?username=gyungmini306-blip&show_icons=true&include_all_commits=true&hide_border=true&bg_color=ffffff&title_color=24292f&text_color=57606a&icon_color=3b4998&ring_color=3b4998" alt="GitHub Stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=gyungmini306-blip&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=c9d1d9" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gyungmini306-blip&layout=compact&hide_border=true&bg_color=ffffff&title_color=24292f&text_color=57606a" alt="Top Languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=gyungmini306-blip&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=c9d1d9" />
+    <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=gyungmini306-blip&layout=compact&hide_border=true&bg_color=ffffff&title_color=24292f&text_color=57606a" alt="Top Languages" />
   </picture>
 </p>
 
