@@ -43,6 +43,19 @@
   </picture>
 </p>
 
+<!-- 활동 파동 그래프 (다크/라이트 자동 전환) -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=gyungmini306-blip&bg_color=0d1117&color=8fa2f8&line=5c6bc0&point=e6edf3&area=true&hide_border=true" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=gyungmini306-blip&bg_color=ffffff&color=3b4998&line=5c6bc0&point=24292f&area=true&hide_border=true" width="100%" alt="Activity Graph" />
+  </picture>
+</p>
+
+<!-- 스페이스 슈터 잔디 애니메이션 -->
+<p align="center">
+  <img src="game.gif" width="100%" alt="Space Shooter" />
+</p>
+
 <!-- 하단 물결 (다크/라이트 자동 전환) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:272d5e%2C100:0d1117&height=120&section=footer" />
